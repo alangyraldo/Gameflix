@@ -1,0 +1,133 @@
+  <!DOCTYPE html>
+  <html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gameroom</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+   
+  </head>
+  <body>
+    <header>
+      <div class="logo">GAMEROOM</div>
+      <nav>
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#arcade">Arcade</a></li>
+          <li><a href="#contemporaneo">Contemporáneos</a></li>
+          <li><a href="login.html">login </a></li>
+        </ul>
+      </nav>
+  </header>
+  
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Noche Retro &amp; Next‑Gen</h1>
+        <p>Disfruta de los clásicos arcade que marcaron época y los títulos contemporáneos que están revolucionando la industria. ¡Presiona Start!</p>
+      </div>
+    </section>
+
+    
+    <h2 id="arcade" class="section-title">Arcade Classics</h2>
+    <section class="row">
+      <button class="arrow left">❮</button>
+      <div class="row__inner">
+        
+        <div class="tile"><img src="/imgs/pacman.png" alt="Pac‑Man"><span class="tile__title">Pac‑Man</span></div>
+        <div class="tile"><img src="/imgs/Space_Invaders.png" alt="Space Invaders"><span class="tile__title">Space Invaders</span></div>
+        <div class="tile"><img src="/imgs/donkey_kong.png" alt="Donkey Kong"><span class="tile__title">Donkey Kong</span></div>
+        <div class="tile"><img src="/imgs/street_fighter.png" alt="Street Fighter II"><span class="tile__title">Street Fighter II</span></div>
+        <div class="tile"><img src="/imgs/mario.png" alt="Mario Bros"><span class="tile__title">Mario Bros</span></div>
+        <div class="tile"><img src="/imgs/fighting_ice_hockey.png" alt="FightingIceHockey"><span class="tile__title">Fighting Ice Hockey</span></div>
+        <div class="tile"><img src="/imgs/metal_slug.png" alt="Metal Slug"><span class="tile__title">Metal Slug</span></div>
+      </div>
+      <button class="arrow right">❯</button>
+    </section>
+
+  
+    <h2 id="contemporaneo" class="section-title">Contemporary Hits</h2>
+    <section class="row">
+      <button class="arrow left">❮</button>
+      <div class="row__inner">
+        <!-- 10 contemporary game tiles -->
+        <div class="tile"><img src="/imgs/Battlefield_2.png" alt="Battlefield"><span class="tile__title">Battlefield</span></div>
+        <div class="tile"><img src="/imgs/black.png" alt="Black"><span class="tile__title">Black</span></div>
+        <div class="tile"><img src="/imgs/cod3.png" alt="Call of Duty 3"><span class="tile__title">Call of Duty 3</span></div>
+        <div class="tile"><img src="/imgs/burnout.png" alt="Burnout Revenge"><span class="tile__title">Burnout Revenge</span></div>
+        <div class="tile"><img src="/imgs/batman.png" alt="Batman: Vengeance"><span class="tile__title">Batman: Vengeance</span></div>
+        <div class="tile"><img src="/imgs/bleach.png" alt="Bleach"><span class="tile__title">Bleach</span></div>        
+        <div class="tile"><img src="/imgs/contra.png" alt="Contra: Shattered Soldier"><span class="tile__title">Contra: Shattered Soldier</span></div>
+        <div class="tile"><img src="/imgs/fia.png" alt="FIFA"><span class="tile__title">FIFA</span></div>
+      </div>
+      <button class="arrow right">❯</button>
+    </section>
+
+    <div id="info-secciones"></div><br>
+
+
+
+
+<!-- Reseñas -->
+<!-- Caja de comentarios -->
+<section class="reseña-section">
+  <button id="anterior" class="flecha">&#10094;</button>
+  <div id="reseña-dinamica" class="reseña-box">Cargando reseñas...</div>
+  
+<ul id="listaComentarios"></ul>
+  <button id="siguiente" class="flecha">&#10095;</button>
+</section>
+
+<div class="comentarios-container">
+  <h2>Deja tu reseña</h2>
+  <form id="formComentario">
+    <input type="text" id="usuario" placeholder="Tu nombre" required>
+    <textarea id="comentario" placeholder="Escribe tu comentario..." required></textarea>
+    <select id="estrellas" required>
+      <option value="5">⭐⭐⭐⭐⭐ (5)</option>
+      <option value="4">⭐⭐⭐⭐ (4)</option>
+      <option value="3">⭐⭐⭐ (3)</option>
+      <option value="2">⭐⭐ (2)</option>
+      <option value="1">⭐ (1)</option>
+    </select>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div id="listaComentarios" class="lista-comentarios">
+    <!-- comentariosssss -->
+  </div>
+</div>
+
+<section class="mapa-section">
+  <h2>¿Dónde estamos?</h2>
+  <p>📍 Ak 7 #35-85, Bogotá, Colombia</p>
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.9831050502237!2d-74.0651936852376!3d4.615054343388623!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99e6fd48d3e1%3A0xe04e7aa0be2b8c9c!2sAk%207%20%2335-85%2C%20Bogot%C3%A1!5e0!3m2!1ses!2sco!4v1721856000000!5m2!1ses!2sco"
+    width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+
+
+<br>
+    <footer>
+      <p>© 2025 GameFlix - Todos los derechos reservados. Proyecto educativo sin fines comerciales.</p>
+    </footer>
+
+    <!-- 👇 ESTE SCRIPT -->
+    <script src="script.js"></script>
+
+   
+
+    
+    
+    
+    
+  </body>
+  </html>
+

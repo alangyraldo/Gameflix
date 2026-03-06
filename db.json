@@ -1,0 +1,4 @@
+[
+  { "id": 1, "usuario": "Alan", "comentario": "Buen juego", "estrellas": 5 },
+  { "id": 2, "usuario": "Laura", "comentario": "Me encantó", "estrellas": 4 }
+]
